@@ -3,18 +3,23 @@ Welcome to the march_madness_2018 wiki!
 Outline of planned structure:
 
 ## 1_collect_format_data
-This folder's scripts scrape/aggregate/format data for use in later scripts.
+This folder's scripts scrape/aggregate/format data for use in later scripts. Ben is currently working on this.
 
 -code (scripts)
+
 -raw (all raw data inputs go here)
+
 -intermediate (any datasets created before output to next level)
+
 -output (datasets used by later sections of structure)
 
 ## 2_parameterize
 This folder's scripts take input data and create parameterized outputs for use in the neural network.
 
 -code (scripts)
+
 -intermediate (any datasets created before output to next level)
+
 -output (datasets used by neural network)
 
 ## 3_neural_network
